@@ -21,11 +21,11 @@ export default function ProductCard({ product }) {
 
   return (
     <div className="card">
-      {/* IMAGE */}
+      {/* ИЗОБРАЖЕНИЕ */}
       <div className="card-image">
         <img src={images[currentImage]} alt={product.model} />
 
-        {/* ARROWS */}
+        {/* СТРЕЛКИ */}
         {images.length > 1 && (
           <>
             <button className="arrow left" onClick={prevImage}>
@@ -37,7 +37,7 @@ export default function ProductCard({ product }) {
           </>
         )}
 
-        {/* DOTS */}
+        {/* ТОЧКИ */}
         {images.length > 1 && (
           <div className="dots">
             {images.map((_, index) => (
@@ -54,7 +54,7 @@ export default function ProductCard({ product }) {
           <div className="badge">Special Offer</div>
         )}
 
-        {/* FAVORITE */}
+        {/* ИЗБРАННОЕ */}
         <button
           className="favorite"
           onClick={() => setIsFavorite(!isFavorite)}
@@ -63,7 +63,7 @@ export default function ProductCard({ product }) {
         </button>
       </div>
 
-      {/* INFO */}
+      {/* ИНФОРМАЦИЯ */}
       <div className="card-body">
         <p className="brand">{product.make}</p>
         <h4 className="model">{product.model}</h4>
@@ -71,7 +71,7 @@ export default function ProductCard({ product }) {
           ${product.price.toLocaleString()}
         </p>
 
-        {/* CART */}
+        {/* КОРЗИНА */}
         {count === 0 ? (
           <button
             className="add-btn"
